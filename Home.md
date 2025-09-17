@@ -1,2 +1,2 @@
 Welcome to the Game-For-GDC wiki!
-Markdown is cool i guess??
+Markdown is [[cool]] i guess??
